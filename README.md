@@ -1,3 +1,5 @@
+
+
 # Offline Reinforcement Learning via High-Fidelity Generative Behavior Modeling
 
 This is a pytorch implementation of SfBC: [Offline Reinforcement Learning via High-Fidelity Generative Behavior Modeling](https://arxiv.org/abs/2209.14548).
@@ -8,7 +10,7 @@ This is a pytorch implementation of SfBC: [Offline Reinforcement Learning via Hi
 
 ## Requirements
 
-- See conda requirements in `requirements.yml`
+- See conda requirements in `requirements.yml`; the scripts also require `d4rl`
 
 ## Quick Start
 Train the behavior model:
